@@ -99,7 +99,6 @@ header {
 .banner {
     position: relative;
     max-width: 100%;
-    min-height: 500px;
     height: auto;
     display: flex;
     justify-content: center;
@@ -110,7 +109,6 @@ header {
 
 .banner img {
     width: 100%;
-    height: 100%;
     min-height: 500px;
     object-fit: cover;
 }
@@ -155,37 +153,10 @@ header {
     cursor: pointer;
 }
 
-.texto_banner .botao_colecao:hover {
-    opacity: 0.85;
-}
 
-/* -----------------------sessoes--------------- */
 
-.sessoes {
-    margin-top: 20px;
-    margin-bottom: 100px;
-    margin-left: 80px;
-}
 
-.voltar_sessao {
-    display: flex;
-    gap: 6px;
-}
 
-.sessoes a {
-    text-decoration: none;
-    font-size: 18px;
-    color: var(--cinza);
-    font-family: var(--fontehanken);
-}
-
-.sessoes a:hover {
-    color: var(--azul);
-}
-
-.sessoes a.link_atual {
-    color: var(--azul);
-}
 
 /* -----------------------novidades--------------- */
 
@@ -197,6 +168,7 @@ header {
     display: flex;
     flex-direction: column;
     align-items: center;
+    margin-top: 100px;
 }
 
 .container_txtnovidades h2 {

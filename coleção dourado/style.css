@@ -207,12 +207,20 @@ header {
     margin: 100px auto;
 }
 
+
+.produtos a{
+    text-decoration: none;
+}
+
+
+
 .produto {
     width: 280px;
 }
 
 .produto img {
     width: 100%;
+    border-radius: 20px
 }
 
 .produto h3{
@@ -266,33 +274,157 @@ footer {
 }
 
 
+
+@media (max-width: 1190px) {
+
+    .produtos {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        /* deixa os produtos numa grade com a mesma quantidade de px divididos para os produtos */
+        gap: 20px;
+    }
+
+    .produto {
+        width: 100%;
+    }
+}
+
+
+
 @media (max-width: 768px) {
 
-    :root {
-        --espaco-lateral: 20px;
+    header {
+        height: 100px;
     }
 
     .logo {
         height: 80px;
     }
 
+    .box_busca input {
+        width: 150px;
+        font-size: 16px;
+    }
+
     .header_txt2 img {
         width: 40px;
     }
 
-    .txt_banner h1 {
-        font-size: 40px;
+    .banner {
+        min-height: 350px;
     }
 
-    .produtos {
+    .txt_banner {
+        margin-left: 40px;
+        margin-right: 40px;
+        margin-bottom: 40px;
+    }
+
+    .txt_banner h1 {
+        font-size: 48px;
+    }
+
+    .txt_banner p {
+        font-size: 18px;
+    }
+
+    .abas {
+        margin-left: 40px;
         gap: 20px;
     }
 
-    .produto {
-        width: 45%;
+    .produtos {
+        grid-template-columns: repeat(2, 1fr);
+        /* criou duas grades iguais dividindo os produtos, 2 produtos por grade */
+        gap: 30px;
+        margin: 60px auto;
     }
+    
 
     .footer_container {
         flex-direction: column;
+        gap: 10px;
+        padding: 20px 0;
+    }
+}
+
+
+
+@media (max-width: 500px) {
+
+    header {
+        height: 80px;
+    }
+
+    .logo {
+        height: 50px;
+    }
+
+    .box_busca input {
+        width: 110px;
+        font-size: 14px;
+    }
+
+    .header_txt2 {
+        gap: 5px;
+    }
+
+    .header_txt2 img {
+        width: 30px;
+    }
+
+    .banner {
+        min-height: 300px;
+    }
+
+    .txt_banner {
+        margin-left: 20px;
+        margin-right: 20px;
+        margin-bottom: 20px;
+    }
+
+    .txt_banner span {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+
+    .txt_banner h1 {
+        font-size: 36px;
+    }
+
+    .txt_banner p {
+        font-size: 16px;
+    }
+
+    .sessoes a {
+        font-size: 14px;
+    }
+
+    .abas {
+        margin-left: 20px;
+        gap: 5px;
+        flex-wrap: wrap;
+    }
+
+    .abas a {
+        font-size: 16px;
+        padding: 10px 8px;
+    }
+
+    .produtos {
+        gap: 20px 15px;
+        margin: 40px auto;
+    }
+
+    .produto h3 {
+        font-size: 16px;
+    }
+
+    .produto p {
+        font-size: 14px;
+    }
+
+    .footer_nav a {
+        font-size: 16px;
     }
 }
