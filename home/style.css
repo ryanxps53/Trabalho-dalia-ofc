@@ -5,17 +5,19 @@
 }
 
 :root {
-    --fonteterciaria: "Montserrat", sans-serif;
-    --fontejudson: "Judson", sans-serif;
+    --fontemontserrat: "Montserrat", sans-serif;
+    --fontejudson: "Judson", serif;
     --fontehanken: "Hanken Grotesk", sans-serif;
-
+    --fontecormorant: "Cormorant Garamond", serif;
     --cinza: #747878;
     --azul: #062047;
     --dourado: #c9a227;
-    --creme: #FFF7E6;
 }
 
 
+body {
+    background-color: #E8E2D8;
+}
 
 
 
@@ -109,11 +111,11 @@ header {
 
 .banner img {
     width: 100%;
-    min-height: 500px;
+    max-height: 500px;
     object-fit: cover;
 }
 
-/* o texto agora usa flex: um item embaixo do outro, com o espaco controlado pelo gap */
+
 .texto_banner {
     position: absolute;
     top: 10%;
@@ -127,7 +129,7 @@ header {
 
 .texto_banner h1 {
     font-size: 64px;
-    font-family: var(--fontejudson);
+    font-family: var(--fontecormorant);
 }
 
 .destaque {
@@ -135,22 +137,23 @@ header {
 }
 
 .texto_banner p {
-    font-size: 32px;
+    font-size: 28px;
     font-family: var(--fontehanken);
-    font-weight: 600;
-    color: var(--cinza);
+    font-weight: 400;
+    color: var(--azul);
 }
 
 .texto_banner .botao_colecao {
     text-decoration: none;
     text-align: center;
-    padding: 15px 24px;
+    padding: 18px 28px;
     background-color: var(--azul);
     color: white;
     border-radius: 20px;
     font-family: var(--fontehanken);
     font-size: 20px;
     cursor: pointer;
+    margin-top: 40px;
 }
 
 
@@ -203,11 +206,16 @@ header {
     align-items: center;
 }
 
+.produtos h3{
+    font-size: 28px;
+}
+
 
 .produtos img {
     display: block;
     width: 300px;
     max-width: 100%;
+    border-radius: 20px;
 }
 
 .produtos a:hover {
@@ -216,7 +224,7 @@ header {
 
 .produtos span {
     font-size: 24px;
-    font-family: var(--fonteterciaria);
+    font-family: var(--fontehanken);
 }
 
 
@@ -255,7 +263,7 @@ footer {
 
 /* -----------------------MEDIAS---------------------  */
 
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 1032px) {
 
     .logo {
         height: 90px;
@@ -340,20 +348,34 @@ footer {
     }
 }
 
-/* ----------------media 500px correção de quebras------------- */
 
 
-@media screen and (max-width: 500px) {
+
+@media screen and (max-width: 726px) {
 
     .logo {
         height: 70px;
     }
 
     .box_busca input {
-        max-width: 120px;
+        max-width: 150px;
     }
 
-    /* os icones ficam menores em vez de sumir */
+    
+    .texto_banner h1{
+        font-size: 32px;
+    }
+
+    .texto_banner p{
+        font-size: 18px;
+    }
+
+    .texto_banner .botao_colecao{
+        margin-top: 20px;
+        font-size: 16px;
+        padding: 10px 10px;
+    }
+
     .header_txt2 img {
         width: 30px;
     }
