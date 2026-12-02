@@ -6,9 +6,10 @@
 
 :root {
     --fontemontserrat: "Montserrat", sans-serif;
-    --fontejudson: "Judson", serif;
     --fontehanken: "Hanken Grotesk", sans-serif;
     --fontecormorant: "Cormorant Garamond", serif;
+    --fonteplafair: "Playfair Display", serif;
+    --creme: #FFF7E6;
     --cinza: #747878;
     --azul: #062047;
     --dourado: #c9a227;
@@ -26,7 +27,7 @@ header {
     width: 100%;
     display: flex;
     justify-content: center;
-    background-color: #FFF7E6;
+    background-color: var(--creme);
 }
 
 .header_container {
@@ -123,8 +124,8 @@ header {
     width: 50%;
     display: flex;
     flex-direction: column;
+    gap: 15px;
     align-items: flex-start;
-    gap: 20px;
 }
 
 .texto_banner h1 {
@@ -175,14 +176,23 @@ header {
 }
 
 .container_txtnovidades h2 {
-    font-size: 48px;
-    font-family: var(--fontejudson);
-    font-weight: 400;
+    font-weight: 700;
+    font-family: var(--fonteplafair);
+    font-size: 82px;
 }
 
+.container_txtnovidades span {
+    font-size: 48px;
+    font-weight: 300;
+    color: var(--azul);
+}
+
+
 .container_txtnovidades hr {
-    width: 346px;
-    margin-top: 10px;
+    width: 480px;
+    background-color: var(--dourado);
+    height: 2px;
+    border: none;
 }
 
 
@@ -206,7 +216,7 @@ header {
     align-items: center;
 }
 
-.produtos h3{
+.produtos h3 {
     font-size: 28px;
 }
 
@@ -235,6 +245,8 @@ footer {
     display: flex;
     justify-content: center;
     font-family: var(--fontehanken);
+    background-color: var(--creme);
+
 }
 
 
@@ -263,14 +275,14 @@ footer {
 
 /* -----------------------MEDIAS---------------------  */
 
-@media screen and (max-width: 1032px) {
+@media screen and (max-width: 1540px) {
 
     .logo {
-        height: 90px;
+        height: 140px;
     }
 
     .box_busca input {
-        max-width: 150px;
+        max-width: 180px;
         width: 100%;
     }
 
@@ -283,7 +295,7 @@ footer {
     }
 
     .header_txt2 img {
-        width: 40px;
+        width: 60px;
     }
 
 
@@ -321,18 +333,23 @@ footer {
     /* ---------------------section novidades-------------------- */
 
     .container_produtos {
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
-        gap: 30px;
-    }
-
-    .produtos a {
-        max-width: 300px;
-        min-width: 180px;
+        display: grid;
+        grid-template-columns: repeat(3, 5fr);
+        gap: 20px;
     }
 
 
+    .produtos {
+        width: auto;
+    }
+
+
+    .produtos img {
+        width: 240px;
+    }
+
+
+    
 
     /* -----------------footer----------------- */
 
@@ -351,64 +368,107 @@ footer {
 
 
 
-@media screen and (max-width: 726px) {
-
+@media screen and (max-width: 885px) {
     .logo {
-        height: 70px;
-    }
-
-    .box_busca input {
-        max-width: 150px;
-    }
-
-    
-    .texto_banner h1{
-        font-size: 32px;
-    }
-
-    .texto_banner p{
-        font-size: 18px;
-    }
-
-    .texto_banner .botao_colecao{
-        margin-top: 20px;
-        font-size: 16px;
-        padding: 10px 10px;
+        height: 120px;
     }
 
     .header_txt2 img {
-        width: 30px;
+        width: 50px;
     }
 
-    /* ----------------banner------------------ */
-    .texto_banner {
-        max-width: 500px;
-        width: 70%;
+    
+    .texto_banner{
+        top: 0;
+        gap: 5px;
     }
 
+
+    .texto_banner p {
+        font-size: 16px;
+    }
+
+    .texto_banner .botao_colecao {
+        font-size: 16px;
+        padding: 12px 16px;
+        margin-top: 10px;
+    }
 
     .container_txtnovidades h2 {
-        font-size: 36px;
+        font-size: 60px;
     }
 
-    .container_txtnovidades hr {
-        width: 60%;
+    .container_txtnovidades span {
+        font-size: 42px;
     }
 
 
-    /* ---------------footer-------------- */
-
-    .footer_container img {
-        height: 60px;
+  
+    .produtos img {
+        width: 150px;
+        display: block;
     }
 
-    .footer_container {
-        justify-content: space-evenly;
-        max-width: 400px;
-        min-width: 300px;
+    .produtos h3 {
+        font-size: 20px;
     }
 
-    .footer_nav a {
-        font-size: 14px;
+    .produtos span {
+        font-size: 16px;
     }
+
+
+
 }
+
+@media screen and (max-width: 665px){
+
+    .texto_banner{
+        top: 10px;
+        width: 65%;
+    }
+
+
+    .texto_banner h1{
+        font-size: 28px;
+    }
+
+    .texto_banner p{
+        font-size: 12px;
+    }
+
+    .texto_banner .botao_colecao{
+        font-size: 12px;
+        padding: 8px 10px;
+        margin-top: 0;
+
+    }
+
+    .container_txtnovidades h2{
+        font-size: 42px;
+    }
+
+    .container_txtnovidades span{
+        font-size: 26px;
+    }
+
+    .container_txtnovidades hr{
+        width: 250px;
+    }
+
+
+    .container_produtos{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .container_produtos img{
+       width: 250px;
+    }
+
+
+
+
+
+}
+    
