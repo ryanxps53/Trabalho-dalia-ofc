@@ -232,11 +232,19 @@ header {
     opacity: 0.85;
 }
 
-.produtos span {
-    font-size: 24px;
-    font-family: var(--fontehanken);
+.preco_antigo {
+  text-decoration: line-through;
+  text-decoration-color: grey;     
+  text-decoration-thickness: 2px;
+  /* grossura da linha */
+  color: #888;
+  font-size: 0.9em;
 }
-
+.preco_novo {
+  color: #000000;
+  font-weight: bold;
+    font-size: 24px;
+}
 
 /* ------------------footer------------------- */
 

@@ -187,7 +187,7 @@ header {
 }
 
 .abas a {
-    text-decoration: none;
+    text-decoration-thickness: 1px;
     color: var(--cinza);
     padding: 14px 12px;
     font-size: 18px;
